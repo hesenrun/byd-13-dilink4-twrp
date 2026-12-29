@@ -1,0 +1,34 @@
+NOTICE
+
+This repository contains a TWRP recovery port for the BYD DiLink 4.0 head unit
+(Qualcomm QCM6125 / trinket, Android 10, A/B). It is an unofficial, community
+project and is not affiliated with, endorsed by, or supported by BYD.
+
+Licensed under the GNU General Public License v3.0 (see LICENSE). The device
+tree, scripts and documentation here are derivative works of Team Win Recovery
+Project (TWRP), which is licensed under GPLv3.
+
+Third-party components and their licences:
+
+  TWRP (Team Win Recovery Project)        GPLv3
+  Android Open Source Project (AOSP)      Apache License 2.0
+  Linux kernel (used by the device)       GPLv2 — see below
+  Xposed API / LSPosed (module repo only) Apache License 2.0
+
+Kernel and device firmware:
+  The kernel, dtbo and dtb used to build the image are extracted at build time
+  from a stock recovery image that YOU supply (tools/extract_stock.py).
+  No BYD firmware, kernel binary, OTA package, proprietary blob or
+  device-specific calibration data is included in this repository.
+
+  The stock firmware is the property of BYD and its suppliers. Kernel source
+  is available from the device vendor (GPLv2).
+
+HAL binaries:
+  The boot_control HAL libraries are not included; tools/extract_hal.sh pulls
+  them from the device itself. They remain the property of their respective
+  owners.
+
+Trademarks:
+  BYD, DiLink and any other names are trademarks of their respective owners
+  and are used here only for identification.

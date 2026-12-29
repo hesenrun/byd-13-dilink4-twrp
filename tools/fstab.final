@@ -1,0 +1,20 @@
+/system_root ext4 system flags=display="System";logical;fsflags=ro
+/vendor ext4 vendor flags=display="Vendor";logical;fsflags=ro
+/product ext4 product flags=display="Product";logical;fsflags=ro
+/data f2fs /dev/block/by-name/userdata flags=display="Data";wipeingui;wipeduringfactoryreset
+/metadata ext4 /dev/block/by-name/metadata flags=display="Metadata"
+/misc emmc /dev/block/by-name/misc flags=display="Misc";backup
+/boot emmc /dev/block/by-name/boot flags=display="Boot";slotselect;backup
+/recovery emmc /dev/block/by-name/recovery flags=display="Recovery";slotselect;backup
+/dtbo emmc /dev/block/by-name/dtbo flags=display="DTBO";slotselect;backup
+/vbmeta emmc /dev/block/by-name/vbmeta flags=display="VBMeta";slotselect;backup
+/boot_a emmc /dev/block/by-name/boot_a flags=display="Boot (A)";backup
+/recovery_a emmc /dev/block/by-name/recovery_a flags=display="Recovery (A)";backup
+/dtbo_a emmc /dev/block/by-name/dtbo_a flags=display="DTBO (A)";backup
+/vbmeta_a emmc /dev/block/by-name/vbmeta_a flags=display="VBMeta (A)";backup
+/persist emmc /dev/block/by-name/persist flags=display="Persist";backup
+/modemst1 emmc /dev/block/by-name/modemst1 flags=display="ModemST1";backup
+/modemst2 emmc /dev/block/by-name/modemst2 flags=display="ModemST2";backup
+/fsg emmc /dev/block/by-name/fsg flags=display="FSG";backup
+/usb-otg vfat /dev/block/sdg1 flags=display="USB-OTG";storage;wipeingui;removable
+/external_sd vfat /dev/block/sdh1 flags=display="SD Card";storage;wipeingui;removable

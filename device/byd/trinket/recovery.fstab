@@ -1,0 +1,11 @@
+# Android fstab for recovery (trinket / BYD DiLink 4.0)
+# logical partitions live in super; A/B uses slotselect
+
+system    /system    ext4    ro,barrier=1,discard    wait,slotselect,logical
+vendor    /vendor    ext4    ro,barrier=1,discard    wait,slotselect,logical
+product   /product   ext4    ro,barrier=1,discard    wait,slotselect,logical
+
+/dev/block/bootdevice/by-name/userdata    /data        f2fs   noatime,nosuid,nodev,discard    wait,check
+/dev/block/bootdevice/by-name/metadata    /metadata    ext4   noatime,nosuid,nodev,discard    wait
+/dev/block/bootdevice/by-name/misc        /misc        emmc   defaults                       defaults
+/dev/block/bootdevice/by-name/boot        /boot        emmc   defaults                       defaults

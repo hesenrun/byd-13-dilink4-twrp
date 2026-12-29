@@ -1,0 +1,5 @@
+# keep LF for scripts/patches/docs (repo is used on Linux build hosts)
+* text=auto eol=lf
+*.img binary
+*.gz binary
+*.so binary

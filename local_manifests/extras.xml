@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="external/junit" name="platform/external/junit" revision="refs/tags/android-11.0.0_r29" remote="aosp" />
+  <project path="external/hamcrest" name="platform/external/hamcrest" revision="refs/tags/android-11.0.0_r29" remote="aosp" />
+  <project path="external/guava" name="platform/external/guava" revision="refs/tags/android-11.0.0_r29" remote="aosp" />
+  <project path="external/mockito" name="platform/external/mockito" revision="refs/tags/android-11.0.0_r29" remote="aosp" />
+</manifest>

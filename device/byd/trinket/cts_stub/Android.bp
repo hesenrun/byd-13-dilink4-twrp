@@ -1,0 +1,10 @@
+// 桩模块：TWRP 最小化清单移除了部分仓库，但树里仍有 Android.bp 引用其 defaults。
+// 仅为满足 soong 模块解析，不会进入 recovery 镜像。
+
+cc_defaults {
+    name: "cts_defaults",
+}
+
+cc_defaults {
+    name: "qti_camera_device_defaults",
+}

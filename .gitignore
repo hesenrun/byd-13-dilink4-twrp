@@ -1,0 +1,16 @@
+# binaries extracted from the device / stock firmware — never commit
+hal/*.so
+hal/*service
+device/byd/trinket/kernel
+device/byd/trinket/recovery_dtbo.img
+device/byd/trinket/dtb.img
+
+# release binaries: upload as GitHub Release assets, not in git history
+release-assets/*.img
+release-assets/*.img.gz
+
+# build / scratch
+__pycache__/
+*.pyc
+_work*/
+twres_build_*/

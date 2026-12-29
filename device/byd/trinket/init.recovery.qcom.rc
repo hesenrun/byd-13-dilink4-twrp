@@ -1,0 +1,6 @@
+on init
+    write /sys/class/backlight/panel0-backlight/brightness 200
+
+on boot
+    # 保持默认
+    write /proc/sys/kernel/panic_on_oops 1

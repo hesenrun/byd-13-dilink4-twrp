@@ -1,0 +1,6 @@
+// 桩：test/vts-testcase/fuzz 未同步，它定义了 vts_proto_fuzzer_default。
+// 仅为满足 soong 的 -vts.fuzzer 变体引用，不进入 recovery 镜像。
+
+cc_defaults {
+    name: "vts_proto_fuzzer_default",
+}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <project path="test/vts" name="platform/test/vts"
+           revision="refs/tags/android-11.0.0_r29" remote="aosp" />
+  <project path="test/vts-testcase/hal" name="platform/test/vts-testcase/hal"
+           revision="refs/tags/android-11.0.0_r29" remote="aosp" />
+</manifest>

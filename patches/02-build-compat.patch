@@ -1,0 +1,13 @@
+diff --git a/core/tasks/tools/compatibility.mk b/core/tasks/tools/compatibility.mk
+index c1fed90848..46e5de10b9 100644
+--- a/core/tasks/tools/compatibility.mk
++++ b/core/tasks/tools/compatibility.mk
+@@ -44,7 +44,7 @@ test_tools := $(HOST_OUT_JAVA_LIBRARIES)/hosttestlib.jar \
+ test_tools += $(test_suite_tools)
+ 
+ # Include host shared libraries
+-host_shared_libs := $(call copy-many-files, $(COMPATIBILITY.$(test_suite_name).HOST_SHARED_LIBRARY.FILES))
++host_shared_libs :=
+ 
+ compatibility_zip_deps := $(test_artifacts) $(test_tools) $(test_suite_prebuilt_tools) $(test_suite_dynamic_config) $(SOONG_ZIP) $(host_shared_libs)
+ compatibility_zip_resources := $(out_dir)/tools $(out_dir)/testcases
